@@ -3,8 +3,8 @@
 </div>
 
 <p align="center">
-<img alt="" src="https://img.shields.io/badge/release-v1.0.0-brightgreen" style="display: inline-block;" />
-<img alt="" src="https://img.shields.io/badge/cjc-v0.54.3-brightgreen" style="display: inline-block;" />
+<img alt="" src="https://img.shields.io/badge/release-v1.0.1-brightgreen" style="display: inline-block;" />
+<img alt="" src="https://img.shields.io/badge/cjc-v1.2.0-brightgreen" style="display: inline-block;" />
 <img alt="" src="https://img.shields.io/badge/cjcov-100.0%25-brightgreen" style="display: inline-block;" />
 <img alt="" src="https://img.shields.io/badge/state-孵化-brightgreen" style="display: inline-block;" />
 <img alt="" src="https://img.shields.io/badge/domain-HOS/Cloud-brightgreen" style="display: inline-block;" />
@@ -37,15 +37,16 @@ metaphone4cj = { git = "https://gitcode.com/Cangjie-TPC/metaphone4cj.git", outpu
 .
 ├── README.md
 ├── LICENSE
-├── CHANGELOG
+├── CHANGELOG.md
 ├── cjpm.toml
 ├── doc
 |   └── readme-image
 |
-└── src
-	└── test
-    	├── metaphone_test.cj           # 测试代码
-    └── metaphone.cj             # 核心代码
+├── src
+|   └── metaphone.cj              # 核心代码
+└── test
+    └── LLT
+        └── metaphone_test.cj     # LLT测试代码
 ```
 
 ### 2.2 接口说明

@@ -196,7 +196,7 @@ private func pretreatment(value: String): String {
 }
 
 private func at(offset: Int64): Rune {
-    let t = normalized.tryGet(index + offset)
+    let t = normalized.get(index + offset)
     if (t.isNone()) {
         return r' '
     }
